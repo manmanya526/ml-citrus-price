@@ -1,0 +1,7 @@
+﻿模型,最优参数,val_MAPE,val_MAE,val_RMSE,val_R2
+线性回归(Ridge),"{""alpha"": 10.0}",7.029,0.545,0.7238,0.6543
+随机森林,"{""max_depth"": 4, ""min_samples_leaf"": 6, ""max_features"": 1.0}",7.125,0.5511,0.8193,0.5571
+梯度提升,"{""n_estimators"": 200, ""learning_rate"": 0.05, ""max_depth"": 4, ""subsample"": 0.8}",7.304,0.5603,0.8177,0.5588
+SVR,"{""C"": 1.0, ""gamma"": 0.01, ""epsilon"": 0.5}",8.259,0.632,0.8656,0.5056
+决策树,"{""max_depth"": 5, ""min_samples_leaf"": 1}",11.306,0.8763,1.2574,-0.0433
+KNN,"{""n_neighbors"": 25, ""weights"": ""uniform""}",11.689,0.8944,1.3468,-0.197
