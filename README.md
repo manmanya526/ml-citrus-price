@@ -108,7 +108,7 @@ split  = pd.read_csv('data/final/split_main.csv')
 ## 8. 项目（三）建模实验：一个月期价格预测
 
 在指南二产出的主数据集 `data/final/citrus_price_main.csv` 上完成建模实验，报告见
-`reports/机器学习实战_建模实验报告_广西柑橘价格预测.docx`（另有同名 PDF 便于预览）。
+`reports/机器学习实战_建模实验报告_广西柑橘价格预测.docx`。
 
 **任务口径**：用第 t 日已知的价格、日历与产区气象信息，预测第 t+30 日的批发均价（提前一个月）。
 不用“同日预测”，因为同日目标与 `lag1` 几乎重合，任务会退化成“抄昨天的价”，没有决策价值。
@@ -149,7 +149,7 @@ split  = pd.read_csv('data/final/split_main.csv')
 │   └── metadata.json               # 特征列表、超参数、区间、测试指标
 ├── outputs/tables/            # 15 张中间结果表（报告所有数字的来源）
 ├── figures/fig1–fig8.png      # 报告配图
-├── reports/                   # 建模实验报告（docx + pdf）
+├── reports/                   # 建模实验报告（docx）
 └── report/build_report.py     # 由 outputs/tables 生成报告
 ```
 
